@@ -1,4 +1,4 @@
-# Torch-DPhys: A Framework for Integrating Differentiable Physics Components into MOOSE
+# Torch-DPhys: Integrating Differentiable Physics Components into the MOOSE Framework
 
 **Akzhol Almukhametov and Yang Liu**<br>
 Department of Nuclear Engineering, Texas A&M University
